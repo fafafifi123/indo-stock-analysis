@@ -1,15 +1,39 @@
 # Indonesia Stock Hidden Gem Analysis
 ## GARP + Special Situations Framework — IDX Equity Research
 
-**Latest Analysis Date:** November 23, 2026
-**Universe:** 8 holdings updated Nov 23 with verified daily closes (to Fri Nov 20) (BEST carried from Oct 26, not on the holdings list)
+**Latest Analysis Date:** November 30, 2026
+**Universe:** 8 holdings updated Nov 30 with verified daily closes (to Fri Nov 27) (BEST carried from Oct 26, not on the holdings list)
 **Framework:** GARP Quality Filter + Bandarmology + Valuation (DCF) + Stress Testing
 **Data Sources:** IDX filings, IDNFinancials, Stockbit, Bareksa, Investing.com, TradingView, Yahoo Finance, Bloomberg, CNBC Indonesia, Katadata/Databoks, Antara News, Samuel Sekuritas, UOB Kay Hian, MNC Sekuritas, StockWatch, PintarSaham, Kontan, Investortrust, Bisnis.com, Bank Indonesia, MSCI/FTSE Russell index announcements
 
 ---
 
 
-## 🆕 November 23, 2026 — Weekly Update (BI Hikes to 6.00%)
+## 🆕 November 30, 2026 — Weekly Update (Relief Rally; TOTL Stop Hit)
+
+> ### Read first
+> **IHSG +3.73% on the week to 5,338.46 (Fri Nov 27)**, fully reversing the BI-hike sell-off; Nov 27 alone was +1.84%, led by materials (+5.10%) and energy (+2.07%). The rally was locally led: Kontan reports a **net foreign sell of Rp1.57tn** for the week (another outlet reports a Rp380bn net buy; sources conflict), with **BBRI (-Rp505bn)** and **BMRI (-Rp115bn)** among the names sold. BI policy rate 6.00%. IDR ~18,200-18,375. Newcastle December coal futures US$125/t vs US$143 for November.
+>
+> **⚠️ TOTL broke its 1,190 hard stop on Nov 26** (close 1,170, then 1,160 on Nov 27, intraday low 1,120) on 2x average volume while the market rose. BRI Danareksa (Nov 28) kept Buy/TP 1,900 but cut data-centre contract assumptions over US chip-export restrictions. **Downgraded to Hold (exited);** re-entry on a close above 1,300.
+>
+> **Other moves (verified closes):** BMTR **+7.8%**; ADRO **+4.7%** (support held, bounce on volume); BMRI **+3.3%** (first close above the 4,000 pivot, light volume); GPRA +2.3%; BBRI +0.6%; TBLA -1.0%; GOTO **-3.7%** (28 pivot rejected again); TOTL **-7.6%**.
+
+| Stock | Price (Nov 27 close) | Verdict | 6M Target | Stop | R/R | Score | Change |
+|-------|----------------------|---------|-----------|------|-----|-------|--------|
+| [ADRO](reports/analysis_ADRO_2026-11-30.md) | 2,430 | ⚡ Speculative Buy (conditional) | 3,300 | **2,270** (raised) | 5.44 : 1 | 47 | Support held; add above 2,460 |
+| [GOTO](reports/analysis_GOTO_2026-11-30.md) | 26 | ⚡ Speculative Buy | 38 | 24 | 6.0 : 1 (tick-size effect) | 45 | Pivot 28 rejected; accumulation faded |
+| [BBRI](reports/analysis_BBRI_2026-11-30.md) | 3,100 | 🟡 Hold | 3,500 | 2,780 | 1.25 : 1 (3.97 : 1 at 2,925) | 42 | Foreign sold Rp505bn; buy 2,900-2,950 |
+| [TOTL](reports/analysis_TOTL_2026-11-30.md) | 1,160 | 🟡 Hold **(downgrade; stop hit Nov 26)** | 1,900 | exited (re-entry stop 1,110) | 3.16 : 1 on re-entry at 1,300 | 40 | Data-centre slowdown; fundamentals intact |
+| [BMRI](reports/analysis_BMRI_2026-11-30.md) | 4,020 | 🟡 Hold | 4,250 | **3,780** (raised) | 0.96 : 1 | 40 | Closed above 4,000; confirm at 4,110 |
+| [BMTR](reports/analysis_BMTR_2026-11-30.md) | 69 | 🔴 Value Trap | 90 (tactical, only above 76) | 58 | 1.91 : 1 | 31 | Rebound back at 70 resistance |
+| [TBLA](reports/analysis_TBLA_2026-11-30.md) | 520 | 🔴 Value Trap (exited) | withdrawn | 480 (re-entry) | n/a | 23 | Missed the materials rally; 9M not located |
+| [GPRA](reports/analysis_GPRA_2026-11-30.md) | 90 | 🚫 Avoid (Value Trap) | — | 90 (hit Nov 3) | n/a | 19 | Volume spikes; rights terms still undisclosed |
+
+*No stock clears the 55-point Gem threshold. Closest: ADRO on a close above 2,520 and GOTO on a close above 28. Event watch: **MSCI changes effective at today's (Nov 30) close**, TOTL dividend paid Dec 4, December FOMC and BI RDG. Informational only; not investment advice.*
+
+---
+
+## November 23, 2026 — Weekly Update (BI Hikes to 6.00%) *(superseded by Nov 30)*
 
 > ### Read first
 > **Bank Indonesia surprised with a 25bp hike to 6.00% at the Nov 17-18 RDG** (17 of 27 economists polled by Reuters expected a hold). The stated aim was rupiah stability ahead of possible Fed tightening. **IHSG fell five straight sessions, -3.70% on the week to 5,146.33** (Fri Nov 20), giving back most of the post-MSCI rally. Foreigners net sold Rp484bn (Nov 17) and Rp443bn (Nov 18); on Nov 18 they sold **BBRI Rp322.8bn and BMRI Rp152.1bn** and bought BBCA. Weekly flow total not found. IDR ~18,200-18,300.
@@ -289,7 +313,19 @@ BBRI ❌ highest exposure; BMRI ❌ high (foreigners already selling since Sept 
 ---
 ## Report Index
 
-### November 23, 2026 Reports (Latest)
+### November 30, 2026 Reports (Latest)
+| Report | Stock | Verdict |
+|--------|-------|---------|
+| [analysis_ADRO_2026-11-30.md](reports/analysis_ADRO_2026-11-30.md) | ADRO | ⚡ Speculative Buy (conditional; stop raised to 2,270) |
+| [analysis_GOTO_2026-11-30.md](reports/analysis_GOTO_2026-11-30.md) | GOTO | ⚡ Speculative Buy |
+| [analysis_BBRI_2026-11-30.md](reports/analysis_BBRI_2026-11-30.md) | BBRI | 🟡 Hold |
+| [analysis_TOTL_2026-11-30.md](reports/analysis_TOTL_2026-11-30.md) | TOTL | 🟡 Hold (downgrade; stop hit Nov 26) |
+| [analysis_BMRI_2026-11-30.md](reports/analysis_BMRI_2026-11-30.md) | BMRI | 🟡 Hold (stop raised to 3,780) |
+| [analysis_BMTR_2026-11-30.md](reports/analysis_BMTR_2026-11-30.md) | BMTR | 🔴 Value Trap |
+| [analysis_TBLA_2026-11-30.md](reports/analysis_TBLA_2026-11-30.md) | TBLA | 🔴 Value Trap (exited) |
+| [analysis_GPRA_2026-11-30.md](reports/analysis_GPRA_2026-11-30.md) | GPRA | 🚫 Avoid |
+
+### November 23, 2026 Reports
 | Report | Stock | Verdict |
 |--------|-------|---------|
 | [analysis_GOTO_2026-11-23.md](reports/analysis_GOTO_2026-11-23.md) | GOTO | ⚡ Speculative Buy (stop raised to 24) |
