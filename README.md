@@ -1,15 +1,37 @@
 # Indonesia Stock Hidden Gem Analysis
 ## GARP + Special Situations Framework — IDX Equity Research
 
-**Latest Analysis Date:** December 7, 2026
-**Universe:** 8 holdings updated Dec 7 with verified daily closes (to Fri Dec 4) (BEST carried from Oct 26, not on the holdings list)
+**Latest Analysis Date:** December 14, 2026
+**Universe:** 8 holdings updated Dec 14 with verified daily closes (to Fri Dec 11) (BEST carried from Oct 26, not on the holdings list)
 **Framework:** GARP Quality Filter + Bandarmology + Valuation (DCF) + Stress Testing
 **Data Sources:** IDX filings, IDNFinancials, Stockbit, Bareksa, Investing.com, TradingView, Yahoo Finance, Bloomberg, CNBC Indonesia, Katadata/Databoks, Antara News, Samuel Sekuritas, UOB Kay Hian, MNC Sekuritas, StockWatch, PintarSaham, Kontan, Investortrust, Bisnis.com, Bank Indonesia, MSCI/FTSE Russell index announcements
 
 ---
 
 
-## 🆕 December 7, 2026 — Weekly Update (ADRO Breakout + Dividend; GPRA Buyback)
+## 🆕 December 14, 2026 — Weekly Update (Fed Hike, Foreign Exodus from State Banks; BMTR Stop Hit)
+
+> ### Read first
+> **IHSG -4.00% on the week to 5,194.49 (Fri Dec 11)**, with six straight down days to Dec 9 and a -2.22% Friday on a **Rp2.85tn foreign net sell** (Rp1.05tn in the regular market). **The Fed hiked 25bp to 4.00-4.25% on Dec 9** (second hike of 2026; 2027 dot raised to ~4.6%). JISDOR hit a record-weak 18,431 on Dec 3. **BI decides Tue-Wed Dec 15-16**: Bank Mandiri economists expect a hold at 6.00%, others see 25-50bp. Foreigners sold **BBRI (-Rp180.8bn) and BMRI (-Rp148.7bn)** in Friday's first session alone, while buying BBCA.
+>
+> **⚠️ BMTR tactical stop (69) hit Dec 8** (close 68); exited. **⚠️ BMRI closed exactly on its 3,780 stop**: any close below exits. **BBRI reached the 2,900-2,950 buy zone** on a heavy-volume closing low (stage entries only, after the RDG). **ADRO passed the ex-dividend test**: dividend fixed at **Rp223.52/share** (paid Dec 17), and the ex-date drop was only Rp180, leaving it **-0.6% dividend-adjusted vs IHSG -4.0%**. **GOTO** was rejected at 28 on 17.9bn shares and sits one tick above its 24 stop. **GPRA** gave back the whole buyback breakout (91, stop 90).
+
+| Stock | Price (Dec 11 close) | Verdict | 6M Target | Stop | R/R | Score | Change |
+|-------|---------------------|---------|-----------|------|-----|-------|--------|
+| [ADRO](reports/analysis_ADRO_2026-12-14.md) | 2,360 (ex-div) | ⚡ Speculative Buy | 3,080 (ex basis) | 2,220 | 5.14 : 1 | 50 | Ex-date drop < dividend; best relative performer |
+| [GOTO](reports/analysis_GOTO_2026-12-14.md) | 25 | ⚡ Speculative Buy (low conviction) | 38 | 24 | 13 : 1 (tick-distorted) | 43 | 28 rejected on record volume |
+| [BBRI](reports/analysis_BBRI_2026-12-14.md) | 2,900 | 🟡 Hold | 3,500 | 2,780 | 5.0 : 1 | 42 | In buy zone; top foreign sell |
+| [TOTL](reports/analysis_TOTL_2026-12-14.md) | 1,125 | 🟡 Hold (exited) | 1,900 | re-entry stop **1,090** | 4.2 : 1 on re-entry at 1,245 | 39 | 1,160 base failed; low 1,100 |
+| [BMRI](reports/analysis_BMRI_2026-12-14.md) | 3,780 | 🟡 Hold — **on stop** | 4,250 | 3,780 | n/m (1.96 : 1 fresh) | 35 | 5 straight down closes; foreign selling |
+| [BMTR](reports/analysis_BMTR_2026-12-14.md) | 72 | 🔴 Value Trap **(stop hit Dec 8; exited)** | withdrawn | re-entry above 81 | n/a | 28 | Bounce failed on thin volume |
+| [GPRA](reports/analysis_GPRA_2026-12-14.md) | 91 | 🟡 Hold (watch-list) | 120 (tactical) | 90 | 5.8 : 1 (realistic) | 25 | Breakout fully unwound |
+| [TBLA](reports/analysis_TBLA_2026-12-14.md) | 510 | 🔴 Value Trap (exited) | withdrawn | 480 (re-entry) | n/a | 22 | Dormant; 9M still not located |
+
+*No stock clears the 55-point Gem threshold. Closest: ADRO (50) on a close above 2,480 on >45M shares. Event watch: **BI RDG Dec 15-16** (a hike likely triggers the BMRI exit and tests BBRI's 2,780 stop), ADRO dividend payment Dec 17, year-end window dressing. Informational only; not investment advice.*
+
+---
+
+## December 7, 2026 — Weekly Update (ADRO Breakout + Dividend; GPRA Buyback) *(superseded by Dec 14)*
 
 > ### Read first
 > **IHSG +1.35% on the week to 5,410.69 (Fri Dec 4)**, peaking at 5,476 on Dec 1 and then fading for three sessions. Foreigners were net sellers on Dec 2 (Rp525bn) and Dec 3 (Rp734bn) and small net buyers on Dec 1 and Dec 4 (Rp56.6bn); weekly total not found. Foreigners **bought BBRI (+Rp139bn Dec 4) and sold BMRI (-Rp98bn Dec 3, -Rp73.9bn Dec 4)**. BI rate 6.00%; **next RDG Dec 15-16**. HBA coal +3.98% to US$136.01/t.
@@ -337,7 +359,19 @@ BBRI ❌ highest exposure; BMRI ❌ high (foreigners already selling since Sept 
 ---
 ## Report Index
 
-### December 7, 2026 Reports (Latest)
+### December 14, 2026 Reports (Latest)
+| Report | Stock | Verdict |
+|--------|-------|---------|
+| [analysis_ADRO_2026-12-14.md](reports/analysis_ADRO_2026-12-14.md) | ADRO | ⚡ Speculative Buy (ex-dividend test passed) |
+| [analysis_GOTO_2026-12-14.md](reports/analysis_GOTO_2026-12-14.md) | GOTO | ⚡ Speculative Buy (low conviction) |
+| [analysis_BBRI_2026-12-14.md](reports/analysis_BBRI_2026-12-14.md) | BBRI | 🟡 Hold (in buy zone) |
+| [analysis_TOTL_2026-12-14.md](reports/analysis_TOTL_2026-12-14.md) | TOTL | 🟡 Hold (exited; re-entry watch) |
+| [analysis_BMRI_2026-12-14.md](reports/analysis_BMRI_2026-12-14.md) | BMRI | 🟡 Hold (on stop 3,780) |
+| [analysis_BMTR_2026-12-14.md](reports/analysis_BMTR_2026-12-14.md) | BMTR | 🔴 Value Trap (tactical stop hit; exited) |
+| [analysis_GPRA_2026-12-14.md](reports/analysis_GPRA_2026-12-14.md) | GPRA | 🟡 Hold (watch-list) |
+| [analysis_TBLA_2026-12-14.md](reports/analysis_TBLA_2026-12-14.md) | TBLA | 🔴 Value Trap (exited) |
+
+### December 7, 2026 Reports
 | Report | Stock | Verdict |
 |--------|-------|---------|
 | [analysis_ADRO_2026-12-07.md](reports/analysis_ADRO_2026-12-07.md) | ADRO | ⚡ Speculative Buy (pivot broken; cum-dividend Dec 8) |
